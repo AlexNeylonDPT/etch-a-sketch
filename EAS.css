@@ -1,0 +1,29 @@
+.gridSquare {
+
+    border: .5px dashed lightgray;
+    flex-grow: 1;
+    flex-shrink: 1;
+    flex-basis: auto;
+    
+}
+
+#container {
+    display: flex;
+    flex-wrap: nowrap;
+    flex-direction: column;
+    height: 800px;
+    width: 800px;
+    flex-grow: 1;
+}
+
+#gridRow {
+    display: flex;
+    flex-wrap: nowrap;
+    flex: 1 1 auto;
+}
+
+#erase {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
